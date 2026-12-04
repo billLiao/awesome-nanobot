@@ -129,6 +129,7 @@ nanobot supports Model Context Protocol (MCP) for extending capabilities:
 | [Render Template](https://github.com/render-examples/nanobot-render) | One-click Render deploy template |
 | [nanobot-docker (maruf009sultan)](https://github.com/maruf009sultan/nanobot-docker) | ⭐ 17 — Easy non-interactive Docker deployment for nanobot (unofficial) |
 | [Free-Cloud-AI-Agent](https://github.com/Ahmadkhaled11/Free-Cloud-AI-Agent) | ⭐ 19 — Self-hosted Nanobot workspace with multi-provider AI gateway, shared key pools, and browser UI (Docker Compose) |
+| [HostYourBot](https://hostyourbot.com/agents/nanobot/) | Paid managed hosting (closed source): installs nanobot on a private server of your own, with Telegram, Discord and WhatsApp; bring your own model key; from $8.99/month |
 
 ## Skills & Plugins
 

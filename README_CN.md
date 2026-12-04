@@ -197,6 +197,7 @@ nanobot 支持 Model Context Protocol (MCP) 扩展能力，可连接外部工具
 | [Render 模板](https://github.com/render-examples/nanobot-render) | 一键 Render 部署模板 |
 | [nanobot-docker (maruf009sultan)](https://github.com/maruf009sultan/nanobot-docker) | ⭐ 17 — 非交互式 Docker 一键部署（非官方）|
 | [Free-Cloud-AI-Agent](https://github.com/Ahmadkhaled11/Free-Cloud-AI-Agent) | ⭐ 19 — 自托管 Nanobot 工作区：多提供商 AI 网关、共享密钥池、浏览器 UI（Docker Compose）|
+| [HostYourBot](https://hostyourbot.com/agents/nanobot/) | 付费托管服务（闭源）：在你自己的私有服务器上安装 nanobot，支持 Telegram、Discord 和 WhatsApp；自带模型 API 密钥；每月 8.99 美元起 |
 | [Linux Service](https://github.com/HKUDS/nanobot#-linux-service) | systemd 用户服务 |
 
 ### 多实例支持
