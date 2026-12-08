@@ -283,6 +283,7 @@ nanobot supports Model Context Protocol (MCP) for extending capabilities:
 | Workspace Restriction | Set `tools.restrictToWorkspace=true` |
 | Command Execution | Run with restricted user; enable audit logs |
 | Dependency Security | Run `pip-audit` / `npm audit` regularly |
+| Skill Vetting | Scan third-party / ClawHub skills before installing, e.g. with [Ironheights](https://github.com/Frank-Masciopinto/ironheights) (`npx ironheights scan <skill-dir>`; rule-based, no LLM; a clean result is not proof of safety) |
 
 ## Community
 

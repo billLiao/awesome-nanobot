@@ -369,6 +369,7 @@ nanobot gateway --config ~/.nanobot-feishu/config.json --port 18792
 | 工作空间限制 | 设置 `tools.restrictToWorkspace=true` 限制所有工具访问范围 |
 | 命令执行 | 使用受限用户运行；开启审计日志 |
 | 依赖安全 | 定期运行 `pip-audit` / `npm audit` |
+| 技能审查 | 安装第三方 / ClawHub 技能前先扫描，例如使用 [Ironheights](https://github.com/Frank-Masciopinto/ironheights)（`npx ironheights scan <技能目录>`；基于规则，无需 LLM；无告警不代表绝对安全） |
 | 路径追加 | 使用 `tools.exec.pathAppend` 添加额外 PATH 目录 |
 
 ## 社区交流
