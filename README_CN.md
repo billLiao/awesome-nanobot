@@ -336,7 +336,7 @@ nanobot gateway --config ~/.nanobot-feishu/config.json --port 18792
 | 项目 | Stars | 状态 | 描述 |
 |---------|-------|--------|-------------|
 | [NanoBot-Plugin](https://github.com/FloatTech/NanoBot-Plugin) | ⭐ 104 | 🪦 Unmaintained | QQ 机器人插件集合 |
-| [agentclub](https://github.com/dantezhu/agentclub) | ⭐ 6 | ✅ Active | 开源聊天服务器 — 支持人类与 AI 代理，含 Nanobot 频道 |
+| [agentclub](https://github.com/dantezhu/agentclub) | ⭐ 6 | 🪦 Unmaintained | 开源聊天服务器 — 支持人类与 AI 代理，含 Nanobot 频道 |
 | [Nanobot-Feishu](https://github.com/auenger/Nanobot-Feishu) | ⭐ 13 | 🪦 Unmaintained | Nanobot 集成 GLM 和飞书 |
 | [Codex-Listener](https://github.com/TalexCK/Codex-Listener) | ⭐ 15 | 🪦 Unmaintained | 帮助 nanobot 等代理使用 Codex 的监听器 |
 
