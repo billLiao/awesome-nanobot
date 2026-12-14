@@ -205,7 +205,7 @@ nanobot supports Model Context Protocol (MCP) for extending capabilities:
 | [nanobot-on-rpi](https://github.com/msaltnet/nanobot-on-rpi) | ⭐ 0 | 🪦 Unmaintained | Recipe for running nanobot on Raspberry Pi |
 | [NanoMate](https://github.com/shenmintao/NanoMate) | ⭐ 87 | ✅ Active | nanobot × SillyTavern, with Companion Mode |
 | [ShibaClaw](https://github.com/RikyZ90/ShibaClaw) | ⭐ 85 | ✅ Active | Self-hosted AI assistant framework — Multi-channel (Telegram, Discord, Slack), parallel agents, MCP support, WebUI with OAuth |
-| [clawos](https://github.com/mrytsr/clawos) | ⭐ 17 | 🪦 Unmaintained | Linux Panel supporting openclaw, nanobot, picoclaw, nullclaw |
+| [clawos](https://github.com/mrytsr/clawos) | ⭐ 18 | 🪦 Unmaintained | Linux Panel supporting openclaw, nanobot, picoclaw, nullclaw |
 | [Finclaw](https://github.com/martinpmm/Finclaw) | ⭐ 12 | 🪦 Unmaintained | Proactive Finance assistant built on nanobot |
 | [smith](https://github.com/vseplet/smith) | ⭐ 9 | 🪦 Unmaintained | Hackable skinny Clawdbot for Telegram |
 | [Claude-Zeroclaw](https://github.com/vaskesvo5321/Claude-Zeroclaw) | ⭐ 7 | ✅ Active | Lightweight daemon — turns Claude Code into a task scheduler & Telegram assistant |
@@ -214,7 +214,7 @@ nanobot supports Model Context Protocol (MCP) for extending capabilities:
 | [weavbot](https://github.com/yankeguo-deprecated/weavbot) | ⭐ 9 | ✅ Active | Hard fork of nanobot with significant optimizations — interactive onboarding, WeChat channel support |
 | [Galyarder Agent](https://github.com/galyarderlabs/galyarder-agent) | ⭐ 10 | ✅ Active | Experimental agent runtime derived from nanobot — persistent memory, multi-channel presence (WhatsApp/Telegram/Discord/Email/CLI) |
 | [job-hunting-workbench](https://github.com/Egcoo/job-hunting-workbench) | ⭐ 22 | ✅ Active | AI job-hunting prep workbench built on nanobot — resume management, job screenshot recognition, resource-grounded chat, prep task tracking |
-| [Saba](https://github.com/mikilezen/saba) | ⭐ 11 | ✅ Active | Self-hosted AI assistant built on the nanobot runtime — WebUI/TUI, Telegram/WhatsApp channels, approval-gated tools, local memory |
+| [Saba](https://github.com/mikilezen/saba) | ⭐ 12 | ✅ Active | Self-hosted AI assistant built on the nanobot runtime — WebUI/TUI, Telegram/WhatsApp channels, approval-gated tools, local memory |
 
 ## Desktop & GUI
 
@@ -233,7 +233,7 @@ nanobot supports Model Context Protocol (MCP) for extending capabilities:
 | [NanoBot.net](https://github.com/lepollo/NanoBot.net) | ⭐ 13 | 🪦 Unmaintained | .NET 10 port |
 | [nanobot-rs (open-vibe)](https://github.com/open-vibe/nanobot-rs) | ⭐ 10 | 🪦 Unmaintained | Rust port |
 | [sharpclaw](https://github.com/imxcstar/sharpclaw) | ⭐ 24 | 🪦 Unmaintained | AI agent with long-term memory (.NET 10) |
-| [maxclaw](https://github.com/Lichas/maxclaw) | ⭐ 230 | ✅ Active | Ultra-Lightweight AI Assistant in Go |
+| [maxclaw](https://github.com/Lichas/maxclaw) | ⭐ 230 | 🪦 Unmaintained | Ultra-Lightweight AI Assistant in Go |
 | [agent-diva](https://github.com/ProjectViVy/agent-diva) | ⭐ 68 | ✅ Active | Next Gen AI Agent (nanobot-rs-pro, Rust) |
 | [MetalClaw](https://github.com/JunSuzuki1973/MetalClaw) | ⭐ 2 | 🪦 Unmaintained | Personalized AI assistant fork |
 | [nano-claw](https://github.com/hustcc/nano-claw) | ⭐ 69 | 🪦 Unmaintained | 🦞 Claw is a personal AI assistant you run on your own devices, but nano (TypeScript) |
