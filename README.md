@@ -157,6 +157,7 @@ nanobot supports Model Context Protocol (MCP) for extending capabilities:
 | [nanobot-skills](https://github.com/ruslanstarikov/nanobot-skills) | ruslanstarikov | 🪦 Unmaintained | Custom skills collection |
 | [nanobot-skills](https://github.com/LogicIncZo/nanobot-skills) | LogicIncZo | ✅ Active | github-watcher, youtube-recommender |
 | [nanobot-channel-weixin](https://github.com/0xlucac/nanobot-channel-weixin) | 0xlucac | 🪦 Unmaintained | Personal WeChat channel plugin (via iLink Bot API) |
+| [imba-agent](https://github.com/IMBAwallet/agent-mcp) | IMBAwallet | ✅ Active | MIT Agent Skill and hosted MCP servers (keyless docs + Ed25519 prepaid spend, zero crypto-withdrawal endpoints) for virtual Visa/Mastercard cards, 150+ country travel eSIMs, and 20,000+ gift cards |
 
 ### Skill Registry
 
