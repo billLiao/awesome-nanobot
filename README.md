@@ -225,6 +225,7 @@ nanobot supports Model Context Protocol (MCP) for extending capabilities:
 | [nanoBot-ui](https://github.com/qq695500710-ui/nanoBot-ui) | ⭐ 164 | 🪦 Unmaintained | Plug-and-play nanobot UI — ready to use on Windows 10+ |
 | [huanzhen-secretary](https://github.com/kuhua7902-debug/huanzhen-secretary) | ⭐ 18 | ✅ Active | Windows desktop AI secretary based on nanobot |
 | [Collie](https://github.com/FoxRick/Collie) | ⭐ 11 | ✅ Active | Local-first, chat-first AI assistant for Windows — built on nanobot |
+| [ReMynd](https://remyndai.com) | - | - | Local photographic memory for your Mac and your AI agents. |
 
 ## Language Ports
 
