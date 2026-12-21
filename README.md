@@ -251,6 +251,7 @@ nanobot supports Model Context Protocol (MCP) for extending capabilities:
 |---------|-------|--------|-------------|
 | [NanoBot-Plugin](https://github.com/FloatTech/NanoBot-Plugin) | ⭐ 105 | 🪦 Unmaintained | QQ bot plugin collection |
 | [agentclub](https://github.com/dantezhu/agentclub) | ⭐ 6 | 🪦 Unmaintained | Open-source chat server for humans & AI agents — with Nanobot channels |
+| [nanobot-bluechatbox](https://github.com/bluechatbox/nanobot-bluechatbox) | ⭐ 0 | ✅ Active | BlueChatBox channel for nanobot: chat with your agent from the BlueChatBox app on iPhone, Android, Mac and web, with optional end-to-end encryption |
 | [Nanobot-Feishu](https://github.com/auenger/Nanobot-Feishu) | ⭐ 13 | 🪦 Unmaintained | Nanobot + GLM + Feishu integration |
 | [Codex-Listener](https://github.com/TalexCK/Codex-Listener) | ⭐ 15 | 🪦 Unmaintained | Codex Listener that helps agents like nanobot use Codex |
 
