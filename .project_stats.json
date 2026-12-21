@@ -49,19 +49,19 @@
  },
  "HKUDS/ClawTeam": {
   "forks": 755,
-  "stars": 5567
+  "stars": 5566
  },
  "HKUDS/ClawWork": {
   "forks": 1083,
-  "stars": 8572
+  "stars": 8573
  },
  "HKUDS/MoChat": {
   "forks": 51,
   "stars": 231
  },
  "HKUDS/nanobot": {
-  "forks": 8833,
-  "stars": 50896
+  "forks": 8841,
+  "stars": 50917
  },
  "JunSuzuki1973/MetalClaw": {
   "forks": 0,
@@ -85,7 +85,7 @@
  },
  "OpenRaiser/NanoResearch": {
   "forks": 93,
-  "stars": 1282
+  "stars": 1283
  },
  "ProjectViVy/agent-diva": {
   "forks": 12,
@@ -128,11 +128,11 @@
   "stars": 13
  },
  "bcefghj/learn-nanobot": {
-  "forks": 90,
+  "forks": 91,
   "stars": 930
  },
  "billLiao/awesome-nanobot": {
-  "forks": 8,
+  "forks": 7,
   "stars": 29
  },
  "billLiao/bark-push-skills": {
@@ -248,12 +248,12 @@
   "stars": 12
  },
  "nanocoai/nanoclaw": {
-  "forks": 12545,
-  "stars": 31329
+  "forks": 12537,
+  "stars": 31334
  },
  "obot-platform/nanobot": {
   "forks": 200,
-  "stars": 1357
+  "stars": 1356
  },
  "open-vibe/nanobot-rs": {
   "forks": 7,
@@ -288,7 +288,7 @@
   "stars": 117
  },
  "swarmclawai/swarmclaw": {
-  "forks": 152,
+  "forks": 153,
   "stars": 731
  },
  "tankyhsu/nanobot-viking": {
