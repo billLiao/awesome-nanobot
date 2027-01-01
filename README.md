@@ -86,6 +86,7 @@ nanobot supports multiple LLM providers:
 | Moonshot | API | Kimi models |
 | Groq | API | Fast inference |
 | Custom Endpoint | API | OpenAI-compatible APIs |
+| [Veselo AI](https://veselo.ai/en/) | API / MCP | 304 live models (OpenAI/Anthropic-compatible) & remote OAuth 2.1 MCP server |
 | GitHub Copilot | OAuth | Via OAuth |
 | OpenAI Codex | OAuth | Via OAuth |
 
